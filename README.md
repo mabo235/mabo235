@@ -1,10 +1,17 @@
-## Hi, I'm Marc.
+![An artifact crossing the gap between two isolated networks](air-gap.png)
 
-I'm a Platform Architect. I design and build Kubernetes platforms for air-gapped environments.
+## Hi, I'm Marc 👋
 
-I'm particularly interested in how to deliver and upgrade a cluster when it has no internet access. That includes building reproducible OS images, packaging software with the Open Component Model and recovering safely from interrupted upgrades.
+**How do you build an air-gapped Kubernetes platform from scratch and keep it secure, reliable and up to date without relying on external services?**
 
-### What I'm working on
+That's the challenge my team and I take on. I help design and build self-contained Kubernetes platforms for regulated environments. We also design for resource-constrained and edge environments.
 
-- [ChalkOS](https://github.com/mabo235/chalkos/tree/integration) and its [Kubernetes flavor](https://github.com/mabo235/chalkos-k8s/tree/integration) for cluster upgrades and recovery.
-- [Talos Linux](https://github.com/siderolabs/talos/pull/15313) · My proposal to let `talosctl upgrade-k8s` use images pinned by digest.
+Security is a fundamental design principle throughout the entire platform lifecycle, from securing the software supply chain and verifying individual components to hardening the operating system and the Kubernetes platform itself.
+
+### What I work on
+
+- **Immutable Infrastructure** · Operating systems and reproducible builds
+- **Platform Engineering** · Kubernetes, declarative APIs and GitOps
+- **Software Supply Chain Security** · Integrity, provenance and offline delivery
+- **Platform Security** · System hardening, isolation and policy enforcement
+- **Networking & Storage** · Distributed systems and resilient infrastructure
